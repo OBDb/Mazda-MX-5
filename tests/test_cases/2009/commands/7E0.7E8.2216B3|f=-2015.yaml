@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MX5_BARO_V: 46.976
   response: 7E8056216B3B780
+- expected_values:
+    MX5_BARO_V: 48
+  response: 7E8056216B3BB80
