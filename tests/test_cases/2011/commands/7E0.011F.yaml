@@ -25,5 +25,8 @@ test_cases:
     RUNTM: 2004
   response: 7E804411F07D4
 - expected_values:
+    RUNTM: 2008
+  response: 7E804411F07D8
+- expected_values:
     RUNTM: 2035
   response: 7E804411F07F3
