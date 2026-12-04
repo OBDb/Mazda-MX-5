@@ -22,6 +22,9 @@ test_cases:
     AAT: 25
   response: '7E803414641'
 - expected_values:
+    AAT: 31
+  response: '7E803414647'
+- expected_values:
     AAT: 38
   response: 7E80341464E
 - expected_values:
