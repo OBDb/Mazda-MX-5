@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     MX5_O2S12_FT: 0.50049
   response: 7E80562163E0029
+- expected_values:
+    MX5_O2S12_FT: 0.74463
+  response: 7E80562163E003D
+- expected_values:
+    MX5_O2S12_FT: 0.75684
+  response: 7E80562163E003E
+- expected_values:
+    MX5_O2S12_FT: 1.53809
+  response: 7E80562163E007E

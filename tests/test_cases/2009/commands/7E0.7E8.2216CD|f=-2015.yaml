@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     MX5_VT_ACT: 0
   response: 7E8056216CD0000
+- expected_values:
+    MX5_VT_ACT: 0.25
+  response: 7E8056216CD0004
+- expected_values:
+    MX5_VT_ACT: 20.1875
+  response: 7E8056216CD0143
+- expected_values:
+    MX5_VT_ACT: 28.25
+  response: 7E8056216CD01C4

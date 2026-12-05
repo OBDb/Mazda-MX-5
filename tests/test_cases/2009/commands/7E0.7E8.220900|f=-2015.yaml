@@ -7,5 +7,8 @@ test_cases:
     MX5_MAP_V: 1.17
   response: '7E8056209000492'
 - expected_values:
+    MX5_MAP_V: 1.205
+  response: 7E80562090004B5
+- expected_values:
     MX5_MAP_V: 1.46
   response: 7E80562090005B4

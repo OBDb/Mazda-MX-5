@@ -4,6 +4,9 @@ test_cases:
     MX5_IDLE: 720
   response: 7E80562096E0B40
 - expected_values:
+    MX5_IDLE: 775.75
+  response: 7E80562096E0C1F
+- expected_values:
     MX5_IDLE: 875
   response: 7E80562096E0DAC
 - expected_values:

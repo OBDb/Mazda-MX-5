@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     MX5_VT_DIFF: 0
   response: 7E8056216CE0000
+- expected_values:
+    MX5_VT_DIFF: 4095
+  response: 7E8056216CEFFF5
+- expected_values:
+    MX5_VT_DIFF: 4095
+  response: 7E8056216CEFFF7
+- expected_values:
+    MX5_VT_DIFF: 4095
+  response: 7E8056216CEFFFB

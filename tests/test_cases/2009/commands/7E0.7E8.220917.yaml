@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     MX5_TP1_V: 0.63
   response: '7E8056209170276'
+- expected_values:
+    MX5_TP1_V: 1.055
+  response: 7E805620917041F
+- expected_values:
+    MX5_TP1_V: 1.09
+  response: '7E8056209170442'
+- expected_values:
+    MX5_TP1_V: 1.785
+  response: 7E80562091706F9
