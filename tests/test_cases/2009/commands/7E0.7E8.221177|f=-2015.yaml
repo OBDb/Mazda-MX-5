@@ -4,6 +4,9 @@ test_cases:
     MX5_MAF_V: 4.82
   response: 7E80562117712D4
 - expected_values:
+    MX5_MAF_V: 4.96
+  response: '7E8056211771360'
+- expected_values:
     MX5_MAF_V: 5.58
   response: 7E80562117715CC
 - expected_values:

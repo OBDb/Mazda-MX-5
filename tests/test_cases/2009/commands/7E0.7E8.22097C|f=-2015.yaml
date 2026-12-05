@@ -7,5 +7,8 @@ test_cases:
     MX5_GEN_DSD_V: 13.50635
   response: 7E80562097C6C0D
 - expected_values:
+    MX5_GEN_DSD_V: 13.67236
+  response: 7E80562097C6D61
+- expected_values:
     MX5_GEN_DSD_V: 14.17627
   response: 7E80562097C7169

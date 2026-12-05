@@ -7,8 +7,14 @@ test_cases:
     MX5_VT_DUTY: 13.30587
   response: 7E8056216CF1108
 - expected_values:
+    MX5_VT_DUTY: 16.00977
+  response: 7E8056216CF147E
+- expected_values:
     MX5_VT_DUTY: 17.4197
   response: 7E8056216CF164C
 - expected_values:
     MX5_VT_DUTY: 17.52346
   response: 7E8056216CF166E
+- expected_values:
+    MX5_VT_DUTY: 49.3843
+  response: 7E8056216CF3F36

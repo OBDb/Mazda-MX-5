@@ -1,11 +1,20 @@
 command_id: 7E0.7E8.221174|f=-2015
 test_cases:
 - expected_values:
+    MX5_O2S12_A_V: 0.67871
+  response: 7E80562117402B7
+- expected_values:
     MX5_O2S12_A_V: 0.77637
   response: 7E805621174031B
+- expected_values:
+    MX5_O2S12_A_V: 0.78613
+  response: '7E8056211740325'
 - expected_values:
     MX5_O2S12_A_V: 0.88867
   response: 7E805621174038E
 - expected_values:
     MX5_O2S12_A_V: 0.90332
   response: 7E805621174039D
+- expected_values:
+    MX5_O2S12_A_V: 0.94727
+  response: 7E80562117403CA

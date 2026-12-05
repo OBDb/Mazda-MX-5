@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2216E8
 test_cases:
 - expected_values:
+    MX5_GEN_FC: 29.57809
+  response: 7E8056216E825DC
+- expected_values:
     MX5_GEN_FC: 29.8436
   response: 7E8056216E82633
 - expected_values:

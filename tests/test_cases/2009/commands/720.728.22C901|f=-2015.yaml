@@ -21,9 +21,39 @@ test_cases:
 - expected_values:
     MX5_TP_FL: 25.2
     MX5_TP_FR: 25.6
+    MX5_TP_RL: 25.6
+    MX5_TP_RR: 25.8
+  response: 7280762C9017E808081
+- expected_values:
+    MX5_TP_FL: 25.2
+    MX5_TP_FR: 25.6
     MX5_TP_RL: 26
     MX5_TP_RR: 25.8
   response: 7280762C9017E808281
+- expected_values:
+    MX5_TP_FL: 25.2
+    MX5_TP_FR: 25.8
+    MX5_TP_RL: 26.2
+    MX5_TP_RR: 26.2
+  response: 7280762C9017E818383
+- expected_values:
+    MX5_TP_FL: 25.4
+    MX5_TP_FR: 25.8
+    MX5_TP_RL: 25.8
+    MX5_TP_RR: 25.8
+  response: 7280762C9017F818181
+- expected_values:
+    MX5_TP_FL: 25.4
+    MX5_TP_FR: 25.8
+    MX5_TP_RL: 26.2
+    MX5_TP_RR: 26.2
+  response: 7280762C9017F818383
+- expected_values:
+    MX5_TP_FL: 25.8
+    MX5_TP_FR: 26
+    MX5_TP_RL: 26.2
+    MX5_TP_RR: 26.2
+  response: 7280762C90181828383
 - expected_values:
     MX5_TP_FL: 30.4
     MX5_TP_FR: 29.6
