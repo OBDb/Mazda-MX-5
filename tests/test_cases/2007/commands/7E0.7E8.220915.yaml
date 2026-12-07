@@ -7,6 +7,9 @@ test_cases:
     MX5_APP2_V: 1.12
   response: '7E8056209150460'
 - expected_values:
+    MX5_APP2_V: 1.135
+  response: 7E805620915046F
+- expected_values:
     MX5_APP2_V: 1.14
   response: '7E8056209150474'
 - expected_values:

@@ -7,5 +7,5 @@ test_cases:
     MX5_IAT_V: 14.528
   response: 7E80562114A38C0
 - expected_values:
-    MX5_IAT_V: 23.168
-  response: 7E80562114A5A80
+    MX5_IAT_V: 27.52
+  response: 7E80562114A6B80

@@ -4,6 +4,9 @@ test_cases:
     MX5_EGRP_STEPS: 0
   response: 7E80562098E0000
 - expected_values:
+    MX5_EGRP_STEPS: 4
+  response: 7E80562098E0004
+- expected_values:
     MX5_EGRP_STEPS: 5
   response: 7E80562098E0005
 - expected_values:

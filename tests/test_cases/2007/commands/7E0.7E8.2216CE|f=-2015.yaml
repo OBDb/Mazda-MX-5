@@ -4,6 +4,9 @@ test_cases:
     MX5_VT_DIFF: 0
   response: 7E8056216CE0000
 - expected_values:
+    MX5_VT_DIFF: 0.125
+  response: 7E8056216CE0002
+- expected_values:
     MX5_VT_DIFF: 4094.25
   response: 7E8056216CEFFE4
 - expected_values:
