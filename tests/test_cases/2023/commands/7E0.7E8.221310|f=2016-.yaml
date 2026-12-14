@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221310|f=2016-
 test_cases:
 - expected_values:
-    MX5_EOT: 19.22
-  response: '7E8056213101722'
+    MX5_EOT: 17.28
+  response: '7E8056213101660'
 - expected_values:
     MX5_EOT: 26.56
   response: 7E8056213101A00
