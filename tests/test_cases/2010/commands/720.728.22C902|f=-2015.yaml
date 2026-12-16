@@ -1,11 +1,17 @@
 command_id: 720.728.22C902|f=-2015
 test_cases:
 - expected_values:
-    MX5_TT_FL: 37.4
-    MX5_TT_FR: 35.6
+    MX5_TT_FL: 32
+    MX5_TT_FR: 62.6
     MX5_TT_RL: 78.8
-    MX5_TT_RR: 35.6
-  response: 7280762C90235344C34
+    MX5_TT_RR: 30.2
+  response: 7280762C90232434C31
+- expected_values:
+    MX5_TT_FL: 33.8
+    MX5_TT_FR: 32
+    MX5_TT_RL: 78.8
+    MX5_TT_RR: 32
+  response: 7280762C90233324C32
 - expected_values:
     MX5_TT_FL: 59
     MX5_TT_FR: 59
