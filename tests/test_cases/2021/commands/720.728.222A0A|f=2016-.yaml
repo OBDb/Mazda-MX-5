@@ -7,6 +7,9 @@ test_cases:
     MX5_TT_1_ND: 15
   response: 72804622A0A41
 - expected_values:
+    MX5_TT_1_ND: 18
+  response: 72804622A0A44
+- expected_values:
     MX5_TT_1_ND: 20
   response: 72804622A0A46
 - expected_values:
