@@ -9,5 +9,5 @@ test_cases:
     7E8044143002F
     7E8044143002F
 - expected_values:
-    LOAD_ABS: 86.66667
-  response: 7E804414300DD
+    LOAD_ABS: 87.45098
+  response: 7E804414300DF
