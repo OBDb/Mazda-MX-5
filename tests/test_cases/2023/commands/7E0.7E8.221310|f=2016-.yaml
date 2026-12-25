@@ -4,8 +4,8 @@ test_cases:
     MX5_EOT: 15.76
   response: 7E80562131015C8
 - expected_values:
-    MX5_EOT: 26.56
-  response: 7E8056213101A00
+    MX5_EOT: 24
+  response: '7E8056213101900'
 - expected_values:
     MX5_EOT: 29.11
   response: 7E8056213101AFF
