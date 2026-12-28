@@ -186,7 +186,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1169"}, "freq": 1, "filter": { "to": 2015 }, "dbgfilter": { "to": 2005, "years": [2008, 2012] },
   "signals": [
-    {"id": "MX5_TPCT", "path": "Engine", "fmt": { "len": 16, "max": 1023.984375, "div": 64, "unit": "volts" }, "name": "Throttle position closed voltage"}
+    {"id": "MX5_TPCT", "path": "Engine", "fmt": { "len": 16, "max": 1023.9844, "div": 64, "unit": "volts" }, "name": "Throttle position closed voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1174"}, "freq": 1, "filter": { "to": 2015 }, "dbgfilter": { "to": 2005, "years": [2008, 2012] },
   "signals": [
