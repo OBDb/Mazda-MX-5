@@ -1,6 +1,9 @@
 command_id: 720.728.2261B1
 test_cases:
 - expected_values:
+    MX5_FLV: 30
+  response: 728046261B11E
+- expected_values:
     MX5_FLV: 33
   response: 728046261B121
 - expected_values:
