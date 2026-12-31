@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22F433|f=2016-;-2005
 test_cases:
 - expected_values:
+    MX5_BAROMETRIC_P: 99
+  response: 7E80462F43363
+- expected_values:
     MX5_BAROMETRIC_P: 100
   response: 7E80462F43364
